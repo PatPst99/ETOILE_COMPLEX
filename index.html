@@ -3922,7 +3922,7 @@ function openCooldownModal(type) {
     descEl.textContent = 'ซานต้ากำลังเตรียมกล่องของขวัญรอบใหม่ให้คุณ สามารถเรียกได้อีกครั้งเมื่อครบ 1 นาที';
   } else {
     titleEl.textContent = 'กล่องของขวัญกำลังชาร์จพลังหิมะอยู่';
-    descEl.textContent = 'เพื่อความสนุกแบบแฟร์ ๆ เปิดกล่องของขวัญนำโชคได้ทุก ๆ 1 นาทีนะ';
+    descEl.textContent = 'เปิดกล่องของขวัญนำโชคได้ทุก ๆ 1 นาทีนะ';
   }
   m.classList.add('open');
   updateCooldownUI();
@@ -4004,7 +4004,7 @@ function openLuckyGift() {
   } else if (roll < 0.8) {
     const bonus = 15 + Math.floor(Math.random() * 20);
     title = `Crystal Bonus +${bonus} XP`;
-    body = `ขอให้สอบจำนวนเชิงซ้อนได้คะแนนเต็มสวย ๆ อย่าลืมเช็กจตุภาคก่อนหามุม $\theta$ ทุกครั้งนะ`;
+    body = `ขอให้สอบจำนวนเชิงซ้อนได้คะแนนเต็มสวย ๆ อย่าลืมเช็กจตุภาคก่อนหามุม $\\theta$ ทุกครั้งนะ`;
     addXP(bonus);
   } else {
     const p = DATA.problems[Math.floor(Math.random() * DATA.problems.length)];
