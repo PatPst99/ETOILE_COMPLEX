@@ -4446,7 +4446,7 @@ function openLuckyGift() {
   } else if (roll < 0.8) {
     const bonus = 15 + Math.floor(Math.random() * 20);
     title = `Crystal Bonus +${bonus} XP`;
-    body = `ขอให้สอบจำนวนเชิงซ้อนได้คะแนนเต็มสวย ๆ อย่าลืมเช็กจตุภาคก่อนหามุม $\theta$ ทุกครั้งนะ`;
+    body = `ขอให้สอบจำนวนเชิงซ้อนได้คะแนนเต็มสวย ๆ อย่าลืมเช็กจตุภาคก่อนหามุม $\\theta$ ทุกครั้งนะ`;
     addXP(bonus);
   } else {
     const p = DATA.problems[Math.floor(Math.random() * DATA.problems.length)];
